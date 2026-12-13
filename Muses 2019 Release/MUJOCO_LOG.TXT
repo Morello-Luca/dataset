@@ -1,0 +1,110 @@
+WARNING Sat Dec 12 02:14:33 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 02:21:39 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 02:21:39 2026: Nan, Inf or huge value in QACC at DOF 4. The simulation is unstable. Time = 0.0040.
+
+WARNING Sat Dec 12 02:22:14 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 02:22:15 2026: Nan, Inf or huge value in QACC at DOF 4. The simulation is unstable. Time = 0.0040.
+
+WARNING Sat Dec 12 02:25:55 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 02:25:55 2026: Nan, Inf or huge value in QACC at DOF 7. The simulation is unstable. Time = 0.0040.
+
+WARNING Sat Dec 12 02:26:41 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 02:26:41 2026: Nan, Inf or huge value in QACC at DOF 1. The simulation is unstable. Time = 0.0060.
+
+WARNING Sat Dec 12 02:27:58 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 02:27:59 2026: Nan, Inf or huge value in QACC at DOF 7. The simulation is unstable. Time = 0.0040.
+
+WARNING Sat Dec 12 02:29:42 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 02:35:49 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 02:35:53 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 02:36:48 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 02:38:17 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 02:38:26 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 02:39:11 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 02:39:27 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 02:43:05 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 02:46:32 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 02:52:16 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 02:52:53 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 02:56:27 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 03:02:03 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 03:02:03 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 03:03:52 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 03:03:52 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 03:06:32 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
+WARNING Sat Dec 12 03:06:32 2026: Attach conflict when attaching 'robotiq_2f85' to 'ur7e', policy is 'warning'
+impratio: parent has 1 (default), child has 10, keeping parent value
+cone: parent has 0 (default), child has 1, keeping parent value
+
