@@ -40,13 +40,17 @@ def compute_feasible_grasp_target(
     hx, hy, hz = meta.half_extents
     max_y = max(0.0, hy - cfg.pad_margin)
     max_z = max(0.0, hz - cfg.pad_margin)
+    # For top-down grasps, keep pinch within 0.035 m of the top face so the object
+    # does not compenetrate the gripper palm/links at t = 0.
+    min_z = max(-max_z, hz - 0.035) if cfg.approach == "top" else -max_z
+    min_z = min(min_z, max_z)
 
     # Objects are only graspable along X -> keep X centered so fingers straddle [-hx, +hx]
     clamped_local = np.array(
         [
             0.0,
             float(np.clip(desired_local[1], -max_y, max_y)),
-            float(np.clip(desired_local[2], -max_z, max_z)),
+            float(np.clip(desired_local[2], min_z, max_z)),
         ],
         dtype=float,
     )

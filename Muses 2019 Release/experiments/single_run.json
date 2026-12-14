@@ -3,8 +3,9 @@
     "name": "single_run",
     "trajectory_type": "lift_and_hold",
     "output_dir": "experiments",
-    "duration": 3.0,
-    "headless": true,
+    "duration": 10.0,
+    "headless": false,
+    "viewer_mode": "active",
     "verbose": true,
     "seed": null,
     "scene": {
@@ -27,34 +28,34 @@
       "gripper_prefix": "gripper-",
       "q0_seed": [
         0.0,
-        -1.2,
-        1.4,
-        -0.2,
+        -2.2,
+        -1.5,
+        -1.0,
         1.5708,
         0.0
       ],
       "kp": [
-        120.0,
-        150.0,
-        100.0,
-        40.0,
-        30.0,
-        15.0
+        400.0,
+        400.0,
+        400.0,
+        200.0,
+        200.0,
+        200.0
       ],
       "kd": [
-        25.0,
+        30.0,
+        30.0,
         30.0,
         20.0,
-        8.0,
-        6.0,
-        3.0
+        20.0,
+        20.0
       ]
     },
     "obj": {
-      "object_id": "box_000",
+      "object_id": "box_004",
       "dataset_dir": "Object Dataset",
       "spawn_xy": [
-        0.45,
+        0.55,
         0.0
       ],
       "spawn_z": null,
@@ -83,36 +84,36 @@
     }
   },
   "object": {
-    "object_id": "box_000",
-    "xml_path": "C:\\Users\\morel\\Desktop\\dataset\\Muses 2019 Release\\Object Dataset\\box_000.xml",
-    "body_name": "box_000",
-    "joint_name": "box_000_joint",
-    "geom_name": "box_000_geom",
+    "object_id": "box_004",
+    "xml_path": "C:\\Users\\morel\\Desktop\\dataset\\Muses 2019 Release\\Object Dataset\\box_004.xml",
+    "body_name": "box_004",
+    "joint_name": "box_004_joint",
+    "geom_name": "box_004_geom",
     "half_extents": [
-      0.032059,
-      0.07511,
-      0.108688
+      0.011951,
+      0.085499,
+      0.051184
     ],
-    "mass": 0.652051,
+    "mass": 3.408334,
     "com_local": [
-      0.019822,
-      0.025499,
-      0.040419
+      -0.000449,
+      0.007251,
+      0.017633
     ],
     "diaginertia": [
-      0.00239237,
-      0.003379,
-      0.00154734
+      0.01629193,
+      0.00438292,
+      0.01191001
     ],
     "inertia_euler": [
-      25.6059,
-      8.6319,
-      19.3657
+      -11.763,
+      -28.1509,
+      -3.797
     ],
     "rgba": [
-      0.271,
+      0.701,
       0.45,
-      0.879,
+      0.449,
       1.0
     ],
     "friction": [
@@ -122,35 +123,35 @@
     ]
   },
   "spawn_pos": [
-    0.45,
+    0.55,
     0.0,
-    0.108688
+    0.051184
   ],
   "grasp_plan": {
     "q0": [
-      0.3008033592742079,
-      -3.597773135498426,
-      2.1586447099801642,
-      3.0099306838884794,
-      1.5707857443451305,
-      -1.2699895562971963
+      0.24481012403685792,
+      -1.8760150603126757,
+      -1.9405920858710048,
+      -0.8957823597368563,
+      1.5707950766288423,
+      -1.3259845860006607
     ],
     "target_pos_world": [
-      0.45,
+      0.55,
       0.0,
-      0.108688
+      0.067368
     ],
     "clamped_offset_local": [
       0.0,
       0.0,
-      0.0
+      0.016183999999999997
     ],
     "offset_from_com_local": [
-      -0.019822,
-      -0.025499,
-      -0.040419
+      0.000449,
+      -0.007251,
+      -0.0014490000000000024
     ],
-    "ik_pos_err": 5.1484582833605994e-05,
-    "ik_rot_err": 1.2601924006916286e-05
+    "ik_pos_err": 4.784970085385356e-06,
+    "ik_rot_err": 2.110214786838506e-06
   }
 }

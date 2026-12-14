@@ -92,7 +92,7 @@ def main() -> None:
     if args.objects:
         runs = build_sampled_runs(
             object_ids=args.objects,
-            trajectories=["sinusoid", "harmonic", "smooth_sweep"],
+            trajectories=["lift_and_hold"],
             n_offsets=args.n_offsets,
             seed=args.seed,
             duration=args.duration,

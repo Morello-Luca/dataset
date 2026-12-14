@@ -28,16 +28,16 @@ class RobotConfig:
     gripper_xml: str = "robotiq_2f85/2f85.xml"
     site_name: str = "ft_sensor_site"
     gripper_prefix: str = "gripper-"
-    q0_seed: tuple[float, ...] = (0.0, -1.2, 1.4, -0.2, 1.5708, 0.0)
-    kp: tuple[float, ...] = (120.0, 150.0, 100.0, 40.0, 30.0, 15.0)
-    kd: tuple[float, ...] = (25.0, 30.0, 20.0, 8.0, 6.0, 3.0)
+    q0_seed: tuple[float, ...] = (0.0, -2.2, -1.5, -1.0, 1.5708, 0.0)
+    kp: tuple[float, ...] = (400.0, 400.0, 400.0, 200.0, 200.0, 200.0)
+    kd: tuple[float, ...] = (30.0, 30.0, 30.0, 20.0, 20.0, 20.0)
 
 
 @dataclass(frozen=True)
 class ObjectConfig:
     object_id: str | None = "box_000"
     dataset_dir: str = "Object Dataset"
-    spawn_xy: tuple[float, float] = (0.45, 0.0)
+    spawn_xy: tuple[float, float] = (0.55, 0.0)
     spawn_z: float | None = None  # None -> rests on ground plane (z = half_z)
     spawn_quat: tuple[float, float, float, float] = (1.0, 0.0, 0.0, 0.0)
 
@@ -63,6 +63,7 @@ class SimRunConfig:
     output_dir: str = "experiments"
     duration: float = 3.0
     headless: bool = True
+    viewer_mode: str = "passive"  # "passive", "active", or "none"
     verbose: bool = True
     seed: int | None = None
     scene: SceneConfig = field(default_factory=SceneConfig)
@@ -82,25 +83,9 @@ def get_default_runs(
     obj_cfg = ObjectConfig(object_id=object_id)
     return [
         SimRunConfig(
-            name="run_1_sinusoid",
-            trajectory_type="sinusoid",
-            duration=5.0,
-            headless=headless,
-            verbose=verbose,
-            obj=obj_cfg,
-        ),
-        SimRunConfig(
-            name="run_2_harmonic",
-            trajectory_type="harmonic",
-            duration=5.0,
-            headless=headless,
-            verbose=verbose,
-            obj=obj_cfg,
-        ),
-        SimRunConfig(
-            name="run_3_smooth_sweep",
-            trajectory_type="smooth_sweep",
-            duration=5.0,
+            name="run_1_lift_and_hold",
+            trajectory_type="lift_and_hold",
+            duration=3.0,
             headless=headless,
             verbose=verbose,
             obj=obj_cfg,
