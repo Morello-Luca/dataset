@@ -1,20 +1,15 @@
-# UR7e + Robotiq 2F-85 MuJoCo Simulation — Summary
+# UR7e + Robotiq 2F-85 MuJoCo Simulation Framework
 
-## Project Goals
+## Architecture (`scripts/`)
 
-* Run direct torque-controlled simulations of the **UR7e** arm with an attached **Robotiq 2F-85** gripper in MuJoCo ($\tau = K_p e + K_d \dot{e} + \tau_{\text{bias}}$).
-* Track and record joint positions/velocities, end-effector position/linear velocity, wrist force/torque sensor readings, and grasp forces into `.npz` logs.
-* Compensate wrist force/torque readings analytically for gripper gravity and linear/rotational inertial forces ($\mathbf{I}\alpha + \omega \times \mathbf{I}\omega$) to isolate external/contact forces.
-* Inspect trajectories one by one with `run_trajectory.py` first to verify motion and add/save runs into headless dataset batches, then execute parallel headless runs and compare logged results.
-
----
-
-## Files Overview
-
-* **`model_setup.py`**: Builds the combined UR7e + Robotiq 2F-85 model attached at `ft_sensor_site`, sets arm actuators to direct torque control (`gainprm[0]=1.0`, `biastype=NONE`), and provides state, end-effector, grasp force, and raw/compensated wrist F/T helpers.
-* **`telemetry_logger.py`**: Provides `LogConfig` and `TrajectoryLogger` to buffer step telemetry cleanly after `mj_step` and export `.npz` files without cluttering the control loop.
-* **`trajectories.py`**: Defines trajectory generators (`sinusoid`, `harmonic`, `smooth_sweep`) returning `(q_des, qd_des)` at simulation time `t`.
-* **`sim_config.py`**: Stores `SimRunConfig` parameters (trajectory type, output path, duration, `q0`, `kp`, `kd`, `headless`, `verbose`) and default run configurations.
-* **`run_trajectory.py`**: Single-trajectory runner with viewer support for inspecting trajectories one by one and saving/adding them to the dataset before headless batching.
-* **`run_parallel_sims.py`**: Runs multiple simulations concurrently in separate processes (`spawn` context) with a single-line progress bar and `.npz` logging.
-* **`plot_trajectory.py`**: Loads `.npz` files (with commented signal ordering) and plots joint states, end-effector position, raw vs. compensated wrist force/torque, and grasp forces.
+* **`scripts/config.py`**: Dataclasses (`SceneConfig`, `RobotConfig`, `ObjectConfig`, `GraspConfig`, `SimRunConfig`) and `get_default_runs()`.
+* **`scripts/scene_builder.py`**: Stage 0 — creates the base `MjSpec` with solver/gravity options, lighting, skybox, and ground plane.
+* **`scripts/robot_loader.py`**: Stage 1 — loads UR7e + Robotiq 2F-85, configures direct torque control, and provides `RobotHandle` (joint state, EE pose/vel, grasp force, and gripper-compensated wrist F/T).
+* **`scripts/object_loader.py`**: Stage 2 — discovers and parses object XMLs from `Object Dataset/` and injects the selected object at deterministic coordinates without duplicating scene floor/lights.
+* **`scripts/grasp_init.py`**: Stage 3 — enforces the X-axis grasp constraint, clamps `(dy, dz)` grasp offsets to feasible box faces, and solves damped least-squares IK for pre-grasp `q0`.
+* **`scripts/trajectories.py`**: Trajectory generators (`sinusoid`, `harmonic`, `smooth_sweep`).
+* **`scripts/controller.py`**: Shared `build_simulation()`, `step_controller()`, and `run_simulation()` (pre-grasp close phase followed by excitation trajectory).
+* **`scripts/logger.py`**: Saves `.npz` telemetry (including `phase` tags) and `.json` experiment metadata/configuration.
+* **`scripts/run_single.py`**: Single-experiment CLI (`--object`, `--traj`, `--offset`, `--viewer`).
+* **`scripts/run_batch.py`**: Parallel batch runner (`--objects`, `--n-offsets`, `--seed`) using `multiprocessing` (`spawn`).
+* **`scripts/plot_results.py`**: Telemetry plotter (`--input`, `--save`, `--no-show`).

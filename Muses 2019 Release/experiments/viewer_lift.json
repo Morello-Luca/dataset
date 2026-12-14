@@ -1,0 +1,156 @@
+{
+  "config": {
+    "name": "viewer_lift",
+    "trajectory_type": "lift_and_hold",
+    "output_dir": "experiments",
+    "duration": 4.0,
+    "headless": false,
+    "verbose": true,
+    "seed": null,
+    "scene": {
+      "timestep": 0.002,
+      "gravity": [
+        0.0,
+        0.0,
+        -9.81
+      ],
+      "integrator": "implicitfast",
+      "cone": "elliptic",
+      "impratio": 10.0,
+      "add_ground": true,
+      "add_skybox": true
+    },
+    "robot": {
+      "arm_xml": "ur5e/ur7e.xml",
+      "gripper_xml": "robotiq_2f85/2f85.xml",
+      "site_name": "ft_sensor_site",
+      "gripper_prefix": "gripper-",
+      "q0_seed": [
+        0.0,
+        -1.2,
+        1.4,
+        -0.2,
+        1.5708,
+        0.0
+      ],
+      "kp": [
+        120.0,
+        150.0,
+        100.0,
+        40.0,
+        30.0,
+        15.0
+      ],
+      "kd": [
+        25.0,
+        30.0,
+        20.0,
+        8.0,
+        6.0,
+        3.0
+      ]
+    },
+    "obj": {
+      "object_id": "box_000",
+      "dataset_dir": "Object Dataset",
+      "spawn_xy": [
+        0.45,
+        0.0
+      ],
+      "spawn_z": null,
+      "spawn_quat": [
+        1.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "grasp": {
+      "enabled": true,
+      "offset": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "offset_reference": "center",
+      "approach": "top",
+      "open_ctrl": 0.0,
+      "close_ctrl": 255.0,
+      "settle_duration": 0.4,
+      "lift_height": 0.2,
+      "lift_duration": 1.0,
+      "pad_margin": 0.012
+    }
+  },
+  "object": {
+    "object_id": "box_000",
+    "xml_path": "C:\\Users\\morel\\Desktop\\dataset\\Muses 2019 Release\\Object Dataset\\box_000.xml",
+    "body_name": "box_000",
+    "joint_name": "box_000_joint",
+    "geom_name": "box_000_geom",
+    "half_extents": [
+      0.032059,
+      0.07511,
+      0.108688
+    ],
+    "mass": 0.652051,
+    "com_local": [
+      0.019822,
+      0.025499,
+      0.040419
+    ],
+    "diaginertia": [
+      0.00239237,
+      0.003379,
+      0.00154734
+    ],
+    "inertia_euler": [
+      25.6059,
+      8.6319,
+      19.3657
+    ],
+    "rgba": [
+      0.271,
+      0.45,
+      0.879,
+      1.0
+    ],
+    "friction": [
+      0.8,
+      0.005,
+      0.0001
+    ]
+  },
+  "spawn_pos": [
+    0.45,
+    0.0,
+    0.108688
+  ],
+  "grasp_plan": {
+    "q0": [
+      0.3008033592742079,
+      -3.597773135498426,
+      2.1586447099801642,
+      3.0099306838884794,
+      1.5707857443451305,
+      -1.2699895562971963
+    ],
+    "target_pos_world": [
+      0.45,
+      0.0,
+      0.108688
+    ],
+    "clamped_offset_local": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "offset_from_com_local": [
+      -0.019822,
+      -0.025499,
+      -0.040419
+    ],
+    "ik_pos_err": 5.1484582833605994e-05,
+    "ik_rot_err": 1.2601924006916286e-05
+  }
+}
