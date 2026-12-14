@@ -1,0 +1,13 @@
+<?xml version="1.0" ?>
+<mujoco model="box_010">
+  <option timestep="0.002" gravity="0 0 -9.81"/>
+  <worldbody>
+    <light pos="0 0 3" dir="0 0 -1"/>
+    <geom name="floor" type="plane" size="2 2 0.1" rgba="0.85 0.85 0.85 1"/>
+    <body name="box_010" pos="0 0 0.165026">
+      <freejoint name="box_010_joint"/>
+      <inertial pos="-0.008399 -0.017354 0.003091" mass="2.472749" diaginertia="0.01603116 0.00506458 0.01096757" euler="23.7696 -21.5851 3.2422"/>
+      <geom name="box_010_geom" type="box" size="0.027725 0.079257 0.115026" rgba="0.555 0.450 0.595 1.000" friction="0.8 0.005 0.0001"/>
+    </body>
+  </worldbody>
+</mujoco>
