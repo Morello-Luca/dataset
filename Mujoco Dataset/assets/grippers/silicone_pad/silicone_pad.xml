@@ -1,0 +1,54 @@
+
+<mujocoinclude>
+    <option timestep="0.001"
+            integrator="implicitfast">
+        <flag multiccd="enable"/>
+    </option>
+    <default>
+        <default class="silicone_pad">
+            <!-- Collision properties -->
+            <geom type="cylinder"
+                  condim="6"
+                  friction="1.5 0.02 0.005"
+                  solref="0.01 1"
+                  solimp="0.95 0.99 0.001"
+                  margin="0.001"
+                  rgba="0.15 0.15 0.15 1"/>
+
+            <!-- Visual properties -->
+            <geom contype="0"
+                  conaffinity="0"
+                  group="2"/>
+        </default>
+    </default>
+
+    <asset>
+        <material name="silicone_black"
+                  rgba="0.12 0.12 0.12 1"/>
+    </asset>
+
+    <worldbody>
+        <body name="silicone_contact_pad"
+              pos="0 0 0"
+              quat="1 0 0 0">
+
+            <!-- Physical collision surface -->
+            <geom name="silicone_pad_collision"
+                  class="silicone_pad"
+                  size="0.035 0.006"
+                  pos="0 0 0"
+                  contype="1"
+                  conaffinity="1"/>
+
+            <!-- Visual surface -->
+            <geom name="silicone_pad_visual"
+                  type="cylinder"
+                  size="0.035 0.006"
+                  pos="0 0 0"
+                  material="silicone_black"
+                  contype="0"
+                  conaffinity="0"
+                  group="2"/>
+        </body>
+    </worldbody>
+</mujocoinclude>
